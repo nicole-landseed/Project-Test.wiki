@@ -26,18 +26,18 @@ List of Team Members
 
 We’ll use GitHub to organize and track all tasks and progress. Each sprint will have its own Kanban board, and all upcoming work will be kept in the backlog.
 
-#### Sprint Boards: Each sprint will have its own Kanban board to visualize progress.
+**Sprint Boards:** Each sprint will have its own Kanban board to visualize progress.
 
-#### Backlog: This holds all upcoming tasks and features — our source of truth for future sprints.
+Backlog: This holds all upcoming tasks and features — our source of truth for future sprints.
 
-#### Team Check-ins:
+**Team Check-ins:**
 At the start of each work period, post a quick stand-up update covering:
 
 * What you finished last period:
 * What do you plan to work on this period:
 * Any blockers slowing you down:
 
-#### Task Tagging & Classification:
+**Task Tagging & Classification:**
 To keep tasks clear and trackable, we’ll use the following structure:
 
 Work Type: Development | Analysis | Other
@@ -54,13 +54,13 @@ Estimated Hours: Each task should include a rough estimate of hours to complete 
 
 ## How to Contribute
 
-#### We use a feature branch workflow — always branch from develop, make your changes, then open a draft PR back to develop. Once approved, mark it ready for review and use squash and merge to keep a clean history.
+**We use a feature branch workflow** — always branch from develop, make your changes, then open a draft PR back to develop. Once approved, mark it ready for review and use squash and merge to keep a clean history.
 
-#### Use semantic commits like:
+**Use semantic commits like:**
 feat(auth): add password reset
 Common types: feat, fix, docs, refactor, test, chore.
 
-#### Before committing, run:
+**Before committing, run:**
 
 npm run format
 npm run lint-console
@@ -68,13 +68,13 @@ npm test
 npm start
 
 
-#### Pull Requests:
+**Pull Requests:**
 ✅ Tests pass
 ✅ No lint errors
 ✅ Code reviewed
 ✅ Docs updated
 
-#### Best Practices:
+**Best Practices:**
 
 Use TypeScript and follow linting rules.
 
@@ -91,9 +91,9 @@ For help, reach out to the LandSeed Dev Team (Don, Samy, Andrés).
 
 We’ll integrate testing throughout the sprint to keep quality high and reduce rework:
 
-#### Pair Testing: Developers and analysts will test new features together as they’re being built.
+**Pair Testing:** Developers and analysts will test new features together as they’re being built.
 
-#### UAT/QA Testing: User Acceptance and Quality Assurance testing will happen during and right after each sprint to validate functionality and user experience.
+**UAT/QA Testing:** User Acceptance and Quality Assurance testing will happen during and right after each sprint to validate functionality and user experience.
 
 ## User Story Acceptance and Demo
 
