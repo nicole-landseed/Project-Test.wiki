@@ -51,10 +51,10 @@ Estimated Hours: Each task should include a rough estimate of hours to complete 
 ## Sprint Planning
 
 **Prepare for Planning:**
-Before the sprint planning session, the product backlog is reviewed and prioritized, and the team prepares by reviewing upcoming stories, capacity, and dependencies. This preparation helps ensure that the session stays focused and productive.
+Before the sprint planning session, the product owner reviews and prioritizes the product backlog, and the team prepares by reviewing upcoming stories, capacity, and dependencies. This preparation helps ensure that the session stays focused and productive.
 
 **Set the Sprint Goal:**
-During the session, the team agrees on a clear, achievable Sprint Goal that defines the main outcome for the sprint. This goal provides direction and helps the team stay aligned with the broader project objectives.
+During the session, the product owner and the team agree on a clear, achievable Sprint Goal that defines the main outcome for the sprint. This goal provides direction and helps the team stay aligned with the broader project objectives.
 
 **Select Stories for the Sprint:**
 Once the goal is set, the team selects stories from the Product Backlog based on priority and available capacity. Each story is reviewed to confirm understanding, acceptance criteria, and effort estimates. The selected stories then form the Sprint Backlog — the list of work committed for that sprint.
