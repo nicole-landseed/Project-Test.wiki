@@ -81,7 +81,7 @@ Team members should update each card with the start date, target completion date
 **Filtering Issues:**
 The board includes filters to help team members focus on what matters most:
 
-**Current Sprint: **Filter by the label `current sprint` to see all issues planned for the ongoing sprint.
+**Current Sprint:** Filter by the label `current sprint` to see all issues planned for the ongoing sprint.
 
 **Assigned to Me:** Filter by `assigned` and select your name to see only the issues assigned to you.
 
