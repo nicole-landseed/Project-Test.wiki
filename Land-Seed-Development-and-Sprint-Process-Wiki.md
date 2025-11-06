@@ -79,11 +79,12 @@ All issue cards are created before sprint planning to capture tasks, user storie
 Team members should update each card with the start date, target completion date, and estimated hours for completing the task. This ensures visibility into progress and helps with workload planning.
 
 **Filtering Issues:**
+
 The board includes filters to help team members focus on what matters most:
 
 **Current Sprint:** Filter by the label `current sprint` to see all issues planned for the ongoing sprint.
 
-**Assigned to Me:** Filter by `assigned` and select your name to see only the issues assigned to you.
+**Assigned to Me:** Filter by `assignee` and select your name to see only the issues assigned to you.
 
 **Updating Status:**
 Statuses are updated by dragging cards across the board as work progresses. For example, a card moves from `Not Started` to `In Progress`, then `In Review`, and finally to `Done`. This visual flow makes it easy to see overall progress at a glance.
