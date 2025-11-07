@@ -19,7 +19,24 @@ Quality will be maintained through pair testing and UAT/QA testing during or aft
 
 ## The Team
 
-List of Team Members -  In progress
+
+NAME | EMAIL | STATUS | ROLES | ASSIGNED PROJECT
+-- | -- | -- | -- | --
+Don Stevenson | don.stevenson@landseed.ca | ONBOARDED | OVERALL TECHNICAL LEAD | LANDMATCH
+Meshwa Patel | meshwa.patel@landseed.ca | ONBOARDED | FRONTEND TEAM MEMBER | SOIL AI
+Jin Yan | jin.yan@landseed.ca | ONBOARDED | BACKEND TEAM MEMBER | SOIL AI
+Keerthana Vijaya Kumar | keerthana.kumar@landseed.ca | ONBOARDED | FRONTEND TEAM MEMBER | LANDMATCH
+Isabella Serna Ramirez | isabella.ramirez@landseed.ca | ONBOARDED | FRONTEND TEAM MEMBER | SOIL AI
+Maxime Mizero | maximemizero@landseed.ca | ONBOARDED | BACKEND TEAM MEMBER | LANDMATCH
+Osaretin Igbinoba | osaretin.igbinoba@landseed.ca | ONBOARDED | FRONTEND TEAM MEMBER | SOIL AI
+Johnny Gebre | johnny.gebre@landseed.ca | ONBOARDED | TECHNICAL LEAD | SOIL AI
+Joseph Song | joseph.song@landseed.ca | ONBOARDED | BACKEND TEAM MEMBER | SOIL AI
+Sami Ferradji | sami.ferradji@landseed.ca | ONBOARDED | PROJECT COORDINATOR | SOIL AI
+Gagandeep | gagandeep.kaur@landseed.ca | ONBOARDED |   | LANDMATCH
+Faramarz Afzali | faramarz.afzali@landseed.ca | ONBOARDED |   | LANDMATCH
+Wallace Zhao | wallace.zhao@landseed.ca | ONBOARDED |   | LANDMATCH
+Nicole Asite | nicole@landseed.ca | ONBOARDED | PROJECT COORDINATOR |  
+
 
 
 ## How We Communicate & Track Work
