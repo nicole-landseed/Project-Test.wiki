@@ -117,15 +117,10 @@ feat(auth): add password reset
 
 **Common types:** feat, fix, docs, refactor, test, chore.
 
-**Before committing, run:**
-
-`npm run format`
-`npm run lint-console`
-`npm test`
-`npm start`
 
 
-**Pull Requests:**
+**Pull Requests:** For each Pull Request, make sure:
+
 ✅ Tests pass
 ✅ No lint errors
 ✅ Code reviewed
@@ -143,6 +138,8 @@ Test new features and handle errors.
 
 If you hit an issue, check logs, note the error, and report with steps to reproduce.
 For help, reach out to the LandSeed Dev Team (Don, Samy, Andrés).
+
+**Note:** A more detailed contribution guide can be found in each of our repositories' readme.md file.
 
 ## Our Approach to Testing
 
