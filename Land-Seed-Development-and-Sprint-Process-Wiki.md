@@ -7,7 +7,7 @@ Welcome to the Project-Test wiki!
 Version | Date | Comment | Author
 -- | -- | -- | --
 1.0 | 04/11/2025 | First Draft | Nicole O. Asite
-  |   |   |  
+1.1| 07/11/2025  | Updates added after feedback  |  Nicole O. Asite
   |   |   |  
 
 ## How We Do Agile
